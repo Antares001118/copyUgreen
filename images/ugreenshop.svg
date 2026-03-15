@@ -1,0 +1,7 @@
+<svg 
+ xmlns="http://www.w3.org/2000/svg"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="10px" height="10px">
+<path fill-rule="evenodd"  fill="rgb(102, 102, 102)"
+ d="M9.950,8.535 L8.536,9.950 L5.000,6.414 L1.464,9.950 L0.050,8.535 L3.586,5.000 L0.050,1.464 L1.464,0.050 L5.000,3.586 L8.536,0.050 L9.950,1.464 L6.414,5.000 L9.950,8.535 Z"/>
+</svg>
